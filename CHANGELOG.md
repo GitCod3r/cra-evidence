@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.3.2 — 2026-12-03
+
+- `skills/compliance-os-setup/SKILL.md` **0.3.2** — fixes from the first
+  end-to-end test (fresh GitLab project, assistant following only the skill):
+  default-branch detection fallbacks; a platform-URL preflight and a
+  troubleshooting row for SSO-protected preview hosts (`Protected by Vercel
+  Authentication` → the token is never evaluated); "add an `evidence` stage"
+  instead of reusing `test`; failure output and artifact paths; merge policy
+  when only `cra:push` is red; `<namespace>` wording; the optional Compliance OS
+  MCP path (`assistant_setup` scope: add product, register identity, create and
+  store the ingest token without printing it).
+- No change to the component, the action or the scripts.
+
 ## v0.3.1 — 2026-12-03
 
 - **`skills/compliance-os-setup/SKILL.md`** — a setup skill customers hand to
