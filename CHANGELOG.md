@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.3.1 — 2026-12-03
+
+- **`skills/compliance-os-setup/SKILL.md`** — a setup skill customers hand to
+  their AI assistant (Claude Code, Cursor, …) to take a repository from nothing
+  to its first ingested evidence bundle: profile → add the component/action →
+  token + signing identity (done by the user, never by the assistant) → run →
+  report. Tested end to end against a fresh GitLab project with an assistant
+  following only the skill. Also served at
+  https://compliance-os.eu/skills/compliance-os-setup/SKILL.md, versioned with
+  this component.
+- No change to the component, the action or the scripts.
+
 ## v0.3.0 — 2026-10-01
 
 - `push_evidence.sh`: **direct-to-storage transport.** `begin` (one signed

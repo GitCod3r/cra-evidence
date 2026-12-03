@@ -42,6 +42,18 @@ steps:
       CRA_INGEST_TOKEN: ${{ secrets.CRA_INGEST_TOKEN }}             # optional
 ```
 
+## Set up with an AI assistant
+
+[`skills/compliance-os-setup/SKILL.md`](skills/compliance-os-setup/SKILL.md) is
+a skill for Claude Code, Cursor and similar assistants: give it to your
+assistant and it walks your repository to its first ingested bundle — reading
+the repo, proposing the include or workflow as a merge request, telling you
+exactly which token to create and which signing identity to register (it never
+touches the token itself), then confirming the push and reporting what is
+evidenced. Claude Code: save it as `.claude/skills/compliance-os-setup/SKILL.md`
+in your repo. Canonical, versioned copy:
+https://compliance-os.eu/skills/compliance-os-setup/SKILL.md
+
 ## What you get per release
 
 On GitHub the bundle is archived as the run artifact `cra-evidence-<product>`;
